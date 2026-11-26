@@ -206,12 +206,6 @@ svg {
   font-style: italic;
 }
 
-.hero-affiliation {
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 1rem;
-}
-
 .hero-summary {
   max-width: 60ch;
   margin-top: 26px;
@@ -310,16 +304,6 @@ svg {
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-}
-
-.portrait figcaption {
-  padding: 11px 2px 3px;
-  color: var(--muted);
-  font-family: var(--sans);
-  font-size: 9.5px;
-  letter-spacing: 0.13em;
-  text-align: center;
-  text-transform: uppercase;
 }
 
 /* ---------- Sections ---------- */
@@ -610,93 +594,24 @@ svg {
 
 /* ---------- Education ---------- */
 
-.education {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 258px;
-  gap: 56px;
-  align-items: start;
+.edu-entry {
+  padding: 26px 0 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.edu-entry:first-child {
+  padding-top: 0;
+}
+
+.edu-entry:last-child {
+  border-bottom: 0;
+  padding-bottom: 6px;
 }
 
 .edu-degree {
   margin-top: 2px;
   color: var(--ink-soft);
   font-size: 1rem;
-}
-
-.edu-course-label {
-  margin-top: 24px;
-  margin-bottom: 7px;
-  color: var(--muted);
-  font-family: var(--sans);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.course-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 8px;
-}
-
-.course-list li {
-  padding: 3px 10px 4px;
-  background: var(--surface-soft);
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--ink-soft);
-  font-size: 0.85rem;
-}
-
-.course-list span {
-  margin-left: 3px;
-  color: var(--accent);
-  font-family: var(--sans);
-  font-size: 9.5px;
-  font-weight: 600;
-}
-
-.edu-stats {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border-top: 1px solid var(--line-strong);
-  border-left: 1px solid var(--line-strong);
-}
-
-.edu-stats > div {
-  padding: 17px 15px 15px;
-  border-right: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
-}
-
-.edu-stats dt {
-  color: var(--muted);
-  font-family: var(--sans);
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.edu-stats dd {
-  margin-top: 3px;
-  font-size: 1.4rem;
-  line-height: 1.3;
-  white-space: nowrap;
-}
-
-.edu-stats dd span {
-  color: var(--muted);
-  font-size: 0.68em;
-}
-
-.edu-stats dd.small {
-  padding-top: 3px;
-  font-family: var(--sans);
-  font-size: 10.5px;
-  line-height: 1.6;
-  white-space: normal;
 }
 
 /* ---------- Awards ---------- */
@@ -821,8 +736,7 @@ svg {
     gap: 44px;
   }
 
-  .about-grid,
-  .education {
+  .about-grid {
     grid-template-columns: minmax(0, 1fr) 232px;
     gap: 36px;
   }
@@ -874,8 +788,7 @@ svg {
     font-size: 1rem;
   }
 
-  .about-grid,
-  .education {
+  .about-grid {
     grid-template-columns: 1fr;
     gap: 30px;
   }
